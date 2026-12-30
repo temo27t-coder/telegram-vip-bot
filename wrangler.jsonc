@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "telegram-vip-bot",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-29",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "nodejs_compat_populate_process_env"
+  ],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "BOT_STATE",
+      "id": "b7aa9d338f224a5fa6e0fc53e8df5722"
+    }
+  ],
+  "vars": {
+    "BRAND_NAME": "L4X",
+    "ACADEMY_NAME": "L4X Trading Academy",
+    "STRATEGY_NAME": "OC Strategy",
+    "EXNESS_PARTNER_CODE": "k66q9ywpdp",
+    "EXNESS_PARTNER_LINK": "https://one.toexness.com/a/k66q9ywpdp",
+    "MIN_DEPOSIT": "$50",
+    "MIN_BALANCE_RANGE": "3"
+  }
+}
